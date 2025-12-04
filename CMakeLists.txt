@@ -20,3 +20,19 @@ target_link_libraries(cpackexamplelib Boost::filesystem ${YAML_CPP_LIBRARIES})
 
 DEAL_II_SETUP_TARGET("${PROJECT_NAME}")
 DEAL_II_SETUP_TARGET(cpackexamplelib)
+
+install(TARGETS "${PROJECT_NAME}" DESTINATION bin)
+
+install(TARGETS cpackexamplelib DESTINATION lib)
+
+install(FILES 
+    fem/fem.hpp 
+    filesystem/filesystem.hpp 
+    flatset/flatset.hpp 
+    yamlParser/yamlParser.hpp 
+    DESTINATION include/cpackexamplelib
+)
+
+list(APPEND CMAKE_MODULE_PATH "${CMAKE_SOURCE_DIR}/cmake")
+
+include(CPackConfig)
