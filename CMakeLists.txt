@@ -9,7 +9,6 @@ DEAL_II_INITIALIZE_CACHED_VARIABLES()
 
 # Uses the FindBoost module of CMake
 find_package(Boost 1.83 COMPONENTS filesystem REQUIRED)
-
 find_package(yaml-cpp 0.6 REQUIRED)
 
 add_library(cpackexamplelib filesystem/filesystem.cpp fem/fem.cpp flatset/flatset.cpp yamlParser/yamlParser.cpp)
@@ -20,3 +19,19 @@ target_link_libraries(cpackexamplelib Boost::filesystem ${YAML_CPP_LIBRARIES})
 
 DEAL_II_SETUP_TARGET("${PROJECT_NAME}")
 DEAL_II_SETUP_TARGET(cpackexamplelib)
+
+install(TARGETS "${PROJECT_NAME}" DESTINATION bin)
+
+install(TARGETS cpackexamplelib DESTINATION lib)
+
+install(FILES 
+    fem/fem.hpp 
+    filesystem/filesystem.hpp 
+    flatset/flatset.hpp 
+    yamlParser/yamlParser.hpp 
+    DESTINATION include/cpackexamplelib
+)
+
+list(APPEND CMAKE_MODULE_PATH "${CMAKE_SOURCE_DIR}/cmake")
+
+include(CPackConfig)
