@@ -1,0 +1,7 @@
+cpackexample (0.1.0) unstable; urgency=medium
+
+  * Initial binary package for the Packaging with CPack exercise. Provides
+    the sample FEM/Boost/yaml-cpp playground from the Simulation Software
+    Engineering course material.
+
+ -- gufarui <st196511@stud.uni-stuttgart.de>  Sun, 07 Dec 2025 15:00:00 +0100
