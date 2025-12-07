@@ -1,0 +1,15 @@
+set(CPACK_PACKAGE_NAME ${PROJECT_NAME})
+
+set(CPACK_PACKAGE_DESCRIPTION_SUMMARY "SSE cpack exercise example project"
+  CACHE STRING "Extended summary.")
+
+set(CPACK_PACKAGE_VENDOR "luxik")
+set(CPACK_PACKAGE_CONTACT "st200343@stud.uni-stuttgart.de")
+set(CPACK_PACKAGE_MAINTAINERS "D4rkDuck ${CPACK_PACKAGE_CONTACT}")
+set(CPACK_PACKAGE_HOMEPAGE_URL "https://github.com/D4rkDuck/cpack-exercise-wt2526")
+
+set(CPACK_DEBIAN_PACKAGE_SHLIBDEPS YES)
+set(CPACK_DEBIAN_FILE_NAME DEB-DEFAULT)
+set(CPACK_STRIP_FILES TRUE)
+
+include(CPack)
