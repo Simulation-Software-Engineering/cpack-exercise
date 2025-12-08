@@ -1,0 +1,20 @@
+set(CPACK_PACKAGE_NAME "${PROJECT_NAME}")
+set(CPACK_PACKAGE_VENDOR "Simonandy28")
+set(CPACK_PACKAGE_DESCRIPTION_SUMMARY "SSE CPack Exercise"
+    CACHE STRING "Exercise about the usage of CPack and CMake")
+set(CPACK_PACKAGE_HOMEPAGE_URL "https://github.com/Simonandy28/cpack-exercise-wt2526")
+set(CPACK_PACKAGE_CONTACT "Simon Merkle <st172506@stud.uni-stuttgart.de>")
+
+# TAR.GZ and eb package
+set(CPACK_GENERATOR "TGZ;DEB")
+set(CPACK_DEBIAN_FILE_NAME DEB-DEFAULT)
+set(CPACK_DEBIAN_PACKAGE_SHLIBDEPS ON)
+set(CPACK_PACKAGING_INSTALL_PREFIX "/usr")
+
+set(CPACK_PACKAGE_DESCRIPTION_FILE "${CMAKE_SOURCE_DIR}/README.md")
+set(CPACK_RESOURCE_FILE_LICENSE "${CMAKE_SOURCE_DIR}/LICENSE")
+
+# Strip compiled code
+set(CPACK_STRIP_FILES TRUE)
+
+include(CPack)
