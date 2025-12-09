@@ -26,3 +26,10 @@ ENV LD_LIBRARY_PATH $LD_LIBRARY_PATH:/usr/local/lib/
 ENV PATH $PATH:/usr/local/bin/
 
 CMD ["/bin/bash"]
+
+# Copy the entrypoint script
+COPY entrypoint.sh /entrypoint.sh
+RUN chmod +x /entrypoint.sh
+
+# Set the script to run automatically
+ENTRYPOINT ["/entrypoint.sh"]
