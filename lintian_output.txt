@@ -1,0 +1,20 @@
+E: cpackexample: dir-in-usr-local [usr/local/bin/]
+E: cpackexample: dir-in-usr-local [usr/local/include/]
+E: cpackexample: dir-in-usr-local [usr/local/include/cpackexamplelib/]
+E: cpackexample: dir-in-usr-local [usr/local/lib/]
+E: cpackexample: extended-description-is-empty
+E: cpackexample: file-in-usr-local [usr/local/bin/cpackexample]
+E: cpackexample: file-in-usr-local [usr/local/include/cpackexamplelib/fem.hpp]
+E: cpackexample: file-in-usr-local [usr/local/include/cpackexamplelib/filesystem.hpp]
+E: cpackexample: file-in-usr-local [usr/local/include/cpackexamplelib/flatset.hpp]
+E: cpackexample: file-in-usr-local [usr/local/include/cpackexamplelib/yamlParser.hpp]
+E: cpackexample: file-in-usr-local [usr/local/lib/libcpackexamplelib.a]
+E: cpackexample: malformed-contact Maintainer Rongchuan
+E: cpackexample: no-changelog usr/share/doc/cpackexample/changelog.gz (native package)
+E: cpackexample: no-copyright-file
+W: cpackexample: file-in-unusual-dir [usr/local/bin/cpackexample]
+W: cpackexample: file-in-unusual-dir [usr/local/include/cpackexamplelib/fem.hpp]
+W: cpackexample: file-in-unusual-dir [usr/local/include/cpackexamplelib/filesystem.hpp]
+W: cpackexample: file-in-unusual-dir [usr/local/include/cpackexamplelib/flatset.hpp]
+W: cpackexample: file-in-unusual-dir [usr/local/include/cpackexamplelib/yamlParser.hpp]
+W: cpackexample: file-in-unusual-dir [usr/local/lib/libcpackexamplelib.a]
