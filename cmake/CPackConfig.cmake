@@ -1,0 +1,38 @@
+# cmake/CPackConfig.cmake
+
+
+set(CPACK_PACKAGE_NAME "cpackexample")
+
+set(CPACK_PACKAGE_VERSION_MAJOR "0")
+set(CPACK_PACKAGE_VERSION_MINOR "1")
+set(CPACK_PACKAGE_VERSION_PATCH "0")
+set(CPACK_PACKAGE_VERSION "0.1.0")
+
+set(CPACK_PACKAGE_VENDOR "Rongchuan Zhang")
+set(CPACK_PACKAGE_CONTACT "rongchuanzhang971@gmail.com")
+set(CPACK_PACKAGE_DESCRIPTION_SUMMARY
+    "Example FEM mini project packaged with CPack for the SSE course.")
+set(CPACK_PACKAGE_HOMEPAGE_URL
+    "https://github.com/zhangrongchuancpack-exercise-wt2526")
+
+set(CPACK_GENERATOR "TGZ;DEB")
+
+set(CPACK_PACKAGING_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
+
+set(CPACK_DEBIAN_PACKAGE_MAINTAINER "Rongchuan Zhang")
+
+set(CPACK_STRIP_FILES ON)
+
+set(CPACK_DEBIAN_PACKAGE_NAME "cpackexample")
+set(CPACK_DEBIAN_PACKAGE_VERSION "${CPACK_PACKAGE_VERSION}")
+set(CPACK_DEBIAN_PACKAGE_ARCHITECTURE "amd64")
+
+# Section / priority
+set(CPACK_DEBIAN_PACKAGE_SECTION "utils")
+set(CPACK_DEBIAN_PACKAGE_PRIORITY "optional")
+
+set(CPACK_DEBIAN_PACKAGE_DEPENDS "libc6, libyaml-cpp-dev")
+
+set(CPACK_DEBIAN_FILE_NAME DEB-DEFAULT)
+
+include(CPack)
