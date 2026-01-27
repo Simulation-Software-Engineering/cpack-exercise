@@ -38,10 +38,10 @@ ARCHIVE DESTINATION ${CMAKE_INSTALL_LIBDIR}
 # Install header files to include/cpackexamplelib/
 install(FILES
     fem/fem.hpp
-    DESTINATION ${CMAKE_INSTALL_INCLUDEDIR}/cpackexamplelib
     filesystem/filesystem.hpp
     yamlParser/yamlParser.hpp
     flatset/flatset.hpp
+    DESTINATION ${CMAKE_INSTALL_INCLUDEDIR}/cpackexamplelib
 )
 
 # Include CPack config

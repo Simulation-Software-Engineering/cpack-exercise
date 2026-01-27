@@ -34,15 +34,9 @@ set(CPACK_DEBIAN_PACKAGE_PRIORITY "optional")
 # Section for the package (optional categorization)
 set(CPACK_DEBIAN_PACKAGE_SECTION "devel")
 
-# Package architecture
-set(CPACK_DEBIAN_PACKAGE_ARCHITECTURE "amd64")
-
 # Required Dependencies
 # Computes shared lib dependencies using shlibdeps
 set(CPACK_DEBIAN_PACKAGE_SHLIBDEPS ON)
-
-# Manually specify dependencies that may not be auto-detected
-set(CPACK_DEBIAN_PACKAGE_DEPENDS "libdeal.ii-dev, libboost-filesystem1.83.0")
 
 # Include CPack module
 include(CPack)
