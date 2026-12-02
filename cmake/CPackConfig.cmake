@@ -1,0 +1,17 @@
+set(CPACK_PACKAGE_NAME "${PROJECT_NAME}")
+set(CPACK_PACKAGE_VENDOR "CodingMarco")
+set(CPACK_PACKAGE_VERSION_MAJOR 0)
+set(CPACK_PACKAGE_VERSION_MINOR 1)
+set(CPACK_PACKAGE_VERSION_PATCH 0)
+set(CPACK_PACKAGE_DESCRIPTION "Simple program to demonstrate the use of CPack to package CMake projects")
+set(CPACK_PACKAGE_DESCRIPTION_SUMMARY "SSE CPack example")
+set(CPACK_PACKAGE_HOMEPAGE_URL "https://github.com/CodingMarco/cpack-exercise")
+set(CPACK_THREADS 0)
+set(CPACK_GENERATOR "TGZ;DEB")
+set(CPACK_STRIP_FILES True)
+
+set(CPACK_DEBIAN_PACKAGE_MAINTAINER "CodingMarco <marco@von-rosenberg.com>")
+set(CPACK_DEBIAN_FILE_NAME DEB-DEFAULT)
+set(CPACK_DEBIAN_PACKAGE_SHLIBDEPS YES)
+
+include(CPack)
