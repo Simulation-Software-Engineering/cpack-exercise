@@ -1,0 +1,10 @@
+running with root privileges is not recommended!
+E: cpackexample: lacks-ldconfig-trigger usr/lib/libcpackexamplelib.so
+E: cpackexample: no-changelog usr/share/doc/cpackexample/changelog.gz (native package)
+E: cpackexample: no-copyright-file
+W: cpackexample: extended-description-line-too-long line 1
+W: cpackexample: maintscript-calls-ldconfig [postinst]
+W: cpackexample: maintscript-calls-ldconfig [postrm]
+W: cpackexample: no-manual-page [usr/bin/cpackexample]
+W: cpackexample: package-name-doesnt-match-sonames libcpackexamplelib
+W: cpackexample: shared-library-lacks-version usr/lib/libcpackexamplelib.so libcpackexamplelib.so
