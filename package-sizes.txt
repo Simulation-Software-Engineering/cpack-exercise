@@ -1,0 +1,4 @@
+4838332 bytes - /tmp/packages-unstripped/cpackexample_0.1.0_amd64.deb
+2633588 bytes - /tmp/packages-stripped/cpackexample_0.1.0_amd64.deb
+4836292 bytes - /tmp/packages-unstripped/cpackexample-0.1.0-Linux.tar.gz
+2630953 bytes - /tmp/packages-stripped/cpackexample-0.1.0-Linux.tar.gz
