@@ -1,0 +1,13 @@
+set(CPACK_PACKAGE_NAME ${PROJECT_NAME})
+set(CPACK_PACKAGE_DESCRIPTION "Example project to package CMake code with CPack")
+set(CPACK_PACKAGE_VENDOR "Akul Variyambat")
+set(CPACK_PACKAGE_CONTACT "akulvj@xyz.com")
+set(CPACK_PACKAGE_HOMEPAGE_URL "https://github.com/akulvj/cpack-exercise")
+set(CPACK_GENERATOR "TGZ;DEB")
+set(CPACK_DEBIAN_PACKAGE_MAINTAINER "akulvj <akulvj@xyz.com>")
+
+set(CPACK_PACKAGE_CHECKSUM "SHA256")
+set(CPACK_RESOURCE_FILE_LICENSE "${CMAKE_CURRENT_SOURCE_DIR}/LICENSE")
+set(CPACK_RESOURCE_FILE_README "${CMAKE_CURRENT_SOURCE_DIR}/README.md")
+
+include(CPack)
