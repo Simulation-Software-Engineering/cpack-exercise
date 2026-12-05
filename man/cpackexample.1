@@ -1,0 +1,18 @@
+.TH CPACKEXAMPLE 1 "December 2026" "cpackexample 0.1.0" "User Commands"
+.SH NAME
+cpackexample \- small example combining deal.II, Boost and yaml-cpp
+.SH SYNOPSIS
+.B cpackexample
+.RI [ YAMLFILE ]
+.SH DESCRIPTION
+Solves a Poisson problem with the finite element method using deal.II,
+modifies a flat set with Boost containers, inspects the current directory
+with Boost filesystem and parses a YAML configuration file with yaml-cpp.
+.PP
+When a YAML file is passed on the command line, it is parsed and the
+value of its version key is printed to the standard output.
+.SH ARGUMENTS
+.IP YAMLFILE
+Optional path to a YAML configuration file to parse.
+.SH SEE ALSO
+Project homepage: https://github.com/dogukangundemir/cpack-exercise
