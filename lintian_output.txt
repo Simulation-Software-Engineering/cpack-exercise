@@ -1,3 +1,2 @@
 E: cpackexample: no-changelog usr/share/doc/cpackexample/changelog.gz (native package)
-E: cpackexample: no-copyright-file
 W: cpackexample: no-manual-page [usr/bin/cpackexample]

@@ -37,4 +37,7 @@ install(FILES
 )
 
 # Packaging configuration (Task 2 & 3)
+install(FILES LICENSE
+  DESTINATION share/doc/cpackexample
+  RENAME copyright)
 include(cmake/CPackConfig.cmake)
