@@ -33,3 +33,5 @@ install(TARGETS "${PROJECT_NAME}" cpackexamplelib
   PUBLIC_HEADER DESTINATION ${CMAKE_INSTALL_INCLUDEDIR}/cpackexamplelib
   INCLUDES DESTINATION ${CMAKE_INSTALL_INCLUDEDIR}/${PROJECT_NAME}
   )
+
+include(cmake/CPackConfig.cmake)
