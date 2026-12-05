@@ -7,4 +7,6 @@ set(CPACK_PACKAGE_CONTACT "IlliaKhaitul <st196820@stud.uni-stuttgart.de>")
 
 set(CPACK_GENERATOR "TGZ;DEB")
 
+set(CPACK_DEBIAN_FILE_NAME DEB-DEFAULT)
+
 include(CPack)
