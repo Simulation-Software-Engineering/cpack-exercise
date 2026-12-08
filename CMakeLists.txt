@@ -20,3 +20,40 @@ target_link_libraries(cpackexamplelib Boost::filesystem ${YAML_CPP_LIBRARIES})
 
 DEAL_II_SETUP_TARGET("${PROJECT_NAME}")
 DEAL_II_SETUP_TARGET(cpackexamplelib)
+
+
+# Install executable and library
+install(
+    TARGETS cpackexample cpackexamplelib
+    RUNTIME DESTINATION bin
+    LIBRARY DESTINATION lib
+    ARCHIVE DESTINATION lib
+)
+
+# Install header files
+install(
+    FILES
+        fem/fem.hpp
+        filesystem/filesystem.hpp
+        flatset/flatset.hpp
+        yamlParser/yamlParser.hpp
+    DESTINATION include/cpackexamplelib
+)
+
+# Install Debian package documentation
+install(
+    FILES debian/copyright
+    DESTINATION share/doc/${PROJECT_NAME}
+)
+
+install(
+    FILES debian/changelog.gz
+    DESTINATION share/doc/${PROJECT_NAME}
+)
+install(
+    FILES man/cpackexample.1.gz
+    DESTINATION share/man/man1
+)
+
+# Configure packaging
+include(cmake/CPackConfig.cmake)
