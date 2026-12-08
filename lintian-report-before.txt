@@ -1,0 +1,7 @@
+E: cpackexample: extended-description-is-empty
+E: cpackexample: malformed-contact Maintainer Anton
+E: cpackexample: no-changelog
+E: cpackexample: no-copyright-file
+E: cpackexample: unstripped-binary-or-object
+W: cpackexample: no-manual-page
+W: cpackexample: undeclared-elf-prerequisites

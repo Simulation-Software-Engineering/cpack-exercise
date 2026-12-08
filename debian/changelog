@@ -1,0 +1,6 @@
+cpackexample (0.1.0) unstable; urgency=medium
+
+  * Initial release of cpackexample.
+  * Add installation rules and CPack packaging for TGZ and DEB.
+
+ -- Anton Rofail <antonrofail@yahoo.com>  Tue, 08 Dec 2026 18:00:00 +0100
